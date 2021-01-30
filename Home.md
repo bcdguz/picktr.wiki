@@ -2,4 +2,4 @@ Welcome to the fullStackProj wiki!
 
 # Design Documents
 
-+ [MVP List](/MVP-List)
++ [MVP List](https://github.com/bcdguz/fullStackProj/wiki/MVP-List)
