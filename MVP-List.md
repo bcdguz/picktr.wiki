@@ -29,3 +29,10 @@
 
 ### 7. Production README (0.5 days)
 
+#### Bonus: Favorites
+  + Users can favorite photos
+  + A user can see all their favorited photos
+
+#### Bonus: Follows
+  + A user can follow another user
+  + Users can view a page to see all of the photos from people they follow
