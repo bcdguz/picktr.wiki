@@ -32,7 +32,7 @@
   + Users cannot add tags to other user's photos
   + A tag will have many photos through a joins table
   + A photo will also have many tags through a joins table
-  + Users can see photos with a similar tag description
+  + Clicking on a tag will display all photos under that tag
 
 ### 7. Production README (0.5 days)
 
