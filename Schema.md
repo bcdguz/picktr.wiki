@@ -44,7 +44,7 @@ column name     | data type | details
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `tag_id     | integer   | not null, foreign key |
+| `tag_id`     | integer   | not null, foreign key |
 | `photo_id`  | integer   | not null, foreign key |
 
 + `photo_id` references `photos`
