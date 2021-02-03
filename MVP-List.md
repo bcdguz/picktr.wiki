@@ -9,23 +9,30 @@
   + A demo user can be used to log in and try out the site
   + Certain features will be blocked unless logged in (uploading photos and commenting)
 
-### 3. Photos (2 days)
+### 3. Photos (2-3 days)
+  + This feature will have CRUD
   + Logged in users can upload photos
   + Users can view a page displaying photos
-  + Logged in users can edit existing posts
+  + Logged in users can edit their existing posts
+  + Logged in users can also delete their own photos
 
 ### 4. Albums (2 days)
   + Logged in users can create albums to nest their photos
   + Albums will display all the photos linked to that album
 
 ### 5. Comments (2 day)
-  + Logged in users can comment on photos
-  + Comments are displayed under the photo
-  + Comments are linked to the user who posted the comment
+  + A message icon will be displayed under a photo where users can click to comment
+  + After clicking the icon all comments for the photo will be displayed
+  + Only logged in users can comment on photos
+  + Logged in users can delete their previous comments
+  + Comments are linked to the user who posted the comment and to the photo the comment is on
 
 ### 6. Tags (1 day)
   + Users can add tags that describe their photo
   + Users cannot add tags to other user's photos
+  + A tag will have many photos through a joins table
+  + A photo will also have many tags through a joins table
+  + Users can see photos with a similar tag description
 
 ### 7. Production README (0.5 days)
 
