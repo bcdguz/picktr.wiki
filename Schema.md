@@ -40,12 +40,22 @@ column name     | data type | details
 + index on `user_id`
 + index on `user_id`
 
+## `tagged_photos`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `tag_id     | integer   | not null, foreign key |
+| `photo_id`  | integer   | not null, foreign key |
+
++ `photo_id` references `photos`
++ `tag_id` references `tags`
++ index on `photo_id`
++ index on `tag_id`
++ this is a joins table
+
 ## `tags`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `name`      | string    | not null,             |
-| `photo_id`  | integer   | not null, foreign key |
 
-+ `photo_id` references `photos`
-+ index on `photo_id`
