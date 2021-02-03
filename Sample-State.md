@@ -54,7 +54,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    (pending other errors to include),
   },
   session: { currentUserId: 1 }
 }
