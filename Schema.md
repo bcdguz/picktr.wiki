@@ -1,6 +1,6 @@
 # Postgres Database Schema
 ## `users`
-column name     | data type | details
+**Column Name** |**Data Type**| **Details**
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `username  `      | string    | not null, indexed, unique
@@ -13,7 +13,7 @@ column name     | data type | details
 + index on `session_token, unique: true`
 
 ## `photos`
-| column name   | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null, indexed     |
@@ -25,7 +25,7 @@ column name     | data type | details
 + img_url will be saved in ActiveStorage
 
 ## `comments`
-| column name   | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `body`        | string    | not null              |
@@ -38,7 +38,7 @@ column name     | data type | details
 + index on `album_id`
 
 ## `albums`
-| column name   | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null,             |
@@ -49,7 +49,7 @@ column name     | data type | details
 + index on `user_id`
 
 ## `photos_albums`
-| column name | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `photo_id`  | integer   | not null, foreign key, indexed
@@ -62,7 +62,7 @@ column name     | data type | details
 + index on `album_id`
 
 ## `tagged_photos`
-| column name | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `tag_id`    | integer   | not null, foreign key, indexed
@@ -75,7 +75,7 @@ column name     | data type | details
 + this is a joins table
 
 ## `tags`
-| column name | data type | details               |
+**Column Name** |**Data Type**| **Details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `name`      | string    | not null,             |
