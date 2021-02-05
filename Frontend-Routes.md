@@ -1,0 +1,26 @@
+# Frontend Routes
+  - `/feed`
+    - `PhotoIndex`
+      - `PhotoIndexItem`
+  - `/signup`
+    - `SessionForm`
+  - `/login`
+    - `SessionForm`
+  - `/users/:userId`
+    - `UserShow`
+    - `PhotoShow` (Only userId's photos)
+      - `CommentShow`
+  - `/photos/new`
+    - `PhotoForm`
+  - `/photos/:photoId` - Single photo view
+    - `PhotoShow`
+      - `CommentShow`
+  - `/albums/:albumId` - Single album view
+    - `AlbumShow`
+      - `PhotoShow` (Only albumId's photos)
+  - `/albums/:albumId/edit` - Album edit form
+    - `AlbumForm`
+  - `/users/:userId/albums` - User albums view
+    - `UserAlbumShow`
+  - `/photos/:tagId`
+    - `PhotoShow` - (Only tagId's photos)
