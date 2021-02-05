@@ -19,14 +19,23 @@ column name     | data type | details
 | `title`       | string    | not null, indexed     |
 | `description` | string    | not null              |
 | `user_id`     | integer   | not null, foreign key |
-| `album_id`    | integer   | foreign key           |
 
 + `user_id` references `users`
 + index on `user_id`
 + `album_id` references `albums`
 + index on `album_id`
-> + still deciding on null validation <-- ?
 + img_url will be saved in ActiveStorage
+
+## `comments`
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `body`        | string    | not null              |
+| `user_id`     | integer   | not null, foreign key |
+| `album_id`    | integer   | not null, foreign key |
+
++ `user_id` references `users`
++ `album_id` references `albums`
 
 ## `albums`
 | column name   | data type | details               |
