@@ -9,12 +9,12 @@
   - `/users/:userId`
     - `UserShow`
     - `PhotoShow` (Only userId's photos)
-      - `CommentShow`
+      - `Comment`
   - `/photos/new`
     - `PhotoForm`
   - `/photos/:photoId`
     - `PhotoShow`
-      - `CommentShow`
+      - `Comment`
   - `/albums/:albumId` 
     - `AlbumShow`
       - `PhotoShow` (Only albumId's photos)
