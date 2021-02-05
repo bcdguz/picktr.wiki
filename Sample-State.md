@@ -1,4 +1,4 @@
-```js
+```javascript
 {
   entities: {
     photos: {
@@ -6,22 +6,22 @@
         id: 1,
         title: "small frog",
         description: "a photo of a tiny frog",
-        user_id: 1,
-        album_id: 1,
+        userId: 1,
+        albumId: 1,
       },
       2: {
         id: 2,
         title: "big frog",
         description: "a photo of a large frog",
-        user_id: 3,
-        album_id: 1
+        userId: 3,
+        albumId: 1
       },
       3: {
         id: 3,
         title: "medium frog",
         description: "a photo of a regular sized frog",
-        user_id: 25,
-        album_id: null,
+        userId: 25,
+        albumId: null,
       }
     },
     user: {
@@ -34,11 +34,11 @@
         username: "steph_curry",
       }
     },
-    tagged_photos: {
+    taggedPhotos: {
       2: {
         id: 2,
-        photo_id: 2,
-        tag_id: 34,
+        photoId: 2,
+        tagId: 34,
       }
     },
     tags: {
@@ -47,11 +47,11 @@
         name: "frog",
       }
     },
-    photos_album: {
+    photosAlbums: {
       5: {
         id: 5,
-        photo_id: 4,
-        album_id: 10,
+        photoId: 4,
+        albumId: 10,
       }
     },
   },
