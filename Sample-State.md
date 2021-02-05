@@ -47,6 +47,13 @@
         name: "frog",
       }
     },
+    photos_album: {
+      5: {
+        id: 5,
+        photo_id: 4,
+        album_id: 10,
+      }
+    },
   },
   ui: {
     loading: true/false,
