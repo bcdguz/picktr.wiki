@@ -1,6 +1,6 @@
 # Postgres Database Schema
 ## `users`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `username  `      | string    | not null, indexed, unique
@@ -13,7 +13,7 @@
 + index on `session_token, unique: true`
 
 ## `photos`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null, indexed     |
@@ -25,7 +25,7 @@
 + img_url will be saved in ActiveStorage
 
 ## `comments`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `body`        | string    | not null              |
@@ -38,7 +38,7 @@
 + index on `album_id`
 
 ## `albums`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null,             |
@@ -49,7 +49,7 @@
 + index on `user_id`
 
 ## `photos_albums`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `photo_id`  | integer   | not null, foreign key, indexed
@@ -62,7 +62,7 @@
 + index on `album_id`
 
 ## `tagged_photos`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `tag_id`    | integer   | not null, foreign key, indexed
@@ -75,7 +75,7 @@
 + this is a joins table
 
 ## `tags`
-**Column Name** |**Data Type**| **Details**
+**column name** |**data type**| **details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `name`      | string    | not null,             |
