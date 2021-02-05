@@ -18,12 +18,10 @@ column name     | data type | details
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null, indexed     |
 | `description` | string    | not null              |
-| `user_id`     | integer   | not null, foreign key |
+| `user_id`     | integer   | not null, foreign key, indexed
 
 + `user_id` references `users`
 + index on `user_id`
-+ `album_id` references `albums`
-+ index on `album_id`
 + img_url will be saved in ActiveStorage
 
 ## `comments`
@@ -31,11 +29,13 @@ column name     | data type | details
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `body`        | string    | not null              |
-| `user_id`     | integer   | not null, foreign key |
-| `album_id`    | integer   | not null, foreign key |
+| `user_id`     | integer   | not null, foreign key, indexed
+| `album_id`    | integer   | not null, foreign key, indexed
 
 + `user_id` references `users`
++ index on `user_id`
 + `album_id` references `albums`
++ index on `album_id`
 
 ## `albums`
 | column name   | data type | details               |
@@ -43,18 +43,30 @@ column name     | data type | details
 | `id`          | integer   | not null, primary key |
 | `title`       | string    | not null,             |
 | `description` | string    | not null              |
-| `user_id`     | integer   | not null, foreign key |
+| `user_id`     | integer   | not null, foreign key, indexed
 
 + `user_id` references `users`
 + index on `user_id`
-+ index on `user_id`
+
+## `photos_albums`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `photo_id`  | integer   | not null, foreign key, indexed
+| `album_id`  | integer   | not null, foreign key, indexed
+
++ this is a joins table for photos and albums
++ `photo_id` references photos
++ index on `photo_id`
++ `album_id` references albums
++ index on `album_id`
 
 ## `tagged_photos`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
-| `tag_id`     | integer   | not null, foreign key |
-| `photo_id`  | integer   | not null, foreign key |
+| `tag_id`    | integer   | not null, foreign key, indexed
+| `photo_id`  | integer   | not null, foreign key, indexed
 
 + `photo_id` references `photos`
 + `tag_id` references `tags`
