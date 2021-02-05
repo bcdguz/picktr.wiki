@@ -12,15 +12,15 @@
       - `CommentShow`
   - `/photos/new`
     - `PhotoForm`
-  - `/photos/:photoId` - Single photo view
+  - `/photos/:photoId`
     - `PhotoShow`
       - `CommentShow`
-  - `/albums/:albumId` - Single album view
+  - `/albums/:albumId` 
     - `AlbumShow`
       - `PhotoShow` (Only albumId's photos)
-  - `/albums/:albumId/edit` - Album edit form
+  - `/albums/:albumId/edit` 
     - `AlbumForm`
-  - `/users/:userId/albums` - User albums view
+  - `/users/:userId/albums`
     - `UserAlbumShow`
   - `/photos/:tagId`
     - `PhotoShow` - (Only tagId's photos)
