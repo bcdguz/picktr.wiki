@@ -8,7 +8,7 @@
     - `SessionForm`
   - `/users/:userId`
     - `UserShow`
-    - `PhotoShow` (Only userId's photos)
+    - `PhotoIndex` (Only userId's photos)
       - `Comment`
   - `/photos/new`
     - `PhotoForm`
@@ -17,10 +17,10 @@
       - `Comment`
   - `/albums/:albumId` 
     - `AlbumShow`
-      - `PhotoShow` (Only albumId's photos)
+      - `PhotoIndex` (Only albumId's photos)
   - `/albums/:albumId/edit` 
     - `AlbumForm`
   - `/users/:userId/albums`
-    - `UserAlbumShow`
+    - `AlbumIndex`
   - `/photos/:tagId`
     - `PhotoShow` - (Only tagId's photos)
