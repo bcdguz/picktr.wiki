@@ -13,14 +13,12 @@
         title: "big frog",
         description: "a photo of a large frog",
         userId: 3,
-        albumId: 1
       },
       3: {
         id: 3,
         title: "medium frog",
         description: "a photo of a regular sized frog",
         userId: 25,
-        albumId: null,
       }
     },
     user: {
