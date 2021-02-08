@@ -7,7 +7,6 @@
         title: "small frog",
         description: "a photo of a tiny frog",
         userId: 1,
-        albumId: 1,
       },
       2: {
         id: 2,
