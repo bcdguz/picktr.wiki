@@ -1,4 +1,6 @@
 # Frontend Routes
+  - `/`
+    - `Welcome`
   - `/feed`
     - `PhotoIndex`
       - `PhotoIndexItem`
