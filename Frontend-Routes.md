@@ -11,12 +11,13 @@
   - `/users/:userId`
     - `UserShow`
     - `PhotoIndex` (Only userId's photos)
-      - `Comment`
   - `/photos/new`
     - `PhotoForm`
-  - `/photos/:photoId`
+  - `/photos/:id`
     - `PhotoShow`
       - `Comment`
+  - `/photos/:id/edit`
+    - `UpdatePhoto`
   - `/albums/:albumId` 
     - `AlbumShow`
       - `PhotoIndex` (Only albumId's photos)
