@@ -44,6 +44,14 @@
         name: "frog",
       }
     },
+    albums: {
+      3: {
+        title: "Puppies",
+        id: 3,
+        description: "A collection of puppy photos",
+        user_id: 1,
+      }
+    },
     photosAlbums: {
       5: {
         id: 5,
