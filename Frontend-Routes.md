@@ -21,7 +21,7 @@
   - `/albums/:albumId` 
     - `AlbumShow`
       - `PhotoIndex` (Only albumId's photos)
-  - `/albums/:albumId/edit` 
+  - `/albums/new` 
     - `AlbumForm`
   - `/users/:userId/albums`
     - `AlbumIndex`
