@@ -59,6 +59,14 @@
         albumId: 10,
       }
     },
+    comments: {
+      10: {
+        id: 10,
+        photoId: 3,
+        userId: 1,
+        body: "That frog is dope!"
+      }
+    },
   },
   ui: {
     loading: true/false,
