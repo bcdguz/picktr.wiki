@@ -30,11 +30,11 @@
 | `id`          | integer   | not null, primary key |
 | `body`        | string    | not null              |
 | `user_id`     | integer   | not null, foreign key, indexed
-| `album_id`    | integer   | not null, foreign key, indexed
+| `photo_id`    | integer   | not null, foreign key, indexed
 
 + `user_id` references `users`
 + index on `user_id`
-+ `album_id` references `albums`
++ `photo_id` references `photos`
 + index on `album_id`
 
 ## `albums`
