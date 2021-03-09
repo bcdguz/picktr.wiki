@@ -37,11 +37,11 @@
         name: "frog",
       }
     },
-    tagged_photos: {
+    taggedPhotos: {
       4: {
         id: 4,
-        tag_id: 3,
-        photo_id: 3,
+        tagId: 3,
+        photoId: 3,
       }
     },
     albums: {
