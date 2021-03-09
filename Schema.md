@@ -66,8 +66,15 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `name`      | string    | not null,             |
+
+## `tagged_photos`
+**Column Name** |**Data Type**| **Details**
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `tag_id`    | integer   | not null, foreign key, indexed
 | `photo_id`  | integer   | not null, foreign key, indexed
 
 + index on `photo_id`
 + `photo_id` references `photos`
 + index on `tag_id`
++ `tag_id` references `tags`
