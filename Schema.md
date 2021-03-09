@@ -61,22 +61,13 @@
 + `album_id` references albums
 + index on `album_id`
 
-## `tagged_photos`
-**Column Name** |**Data Type**| **Details**
-|-------------|-----------|-----------------------|
-| `id`        | integer   | not null, primary key |
-| `tag_id`    | integer   | not null, foreign key, indexed
-| `photo_id`  | integer   | not null, foreign key, indexed
-
-+ `photo_id` references `photos`
-+ `tag_id` references `tags`
-+ index on `photo_id`
-+ index on `tag_id`
-+ this is a joins table
-
 ## `tags`
 **Column Name** |**Data Type**| **Details**
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `name`      | string    | not null,             |
+| `photo_id`  | integer   | not null, foreign key, indexed
 
++ index on `photo_id`
++ `photo_id` references `photos`
++ index on `tag_id`
