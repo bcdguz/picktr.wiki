@@ -31,17 +31,11 @@
         username: "steph_curry",
       }
     },
-    taggedPhotos: {
-      2: {
-        id: 2,
-        photoId: 2,
-        tagId: 34,
-      }
-    },
     tags: {
       3: {
         id: 3,
         name: "frog",
+        photo_id: 3,
       }
     },
     albums: {
