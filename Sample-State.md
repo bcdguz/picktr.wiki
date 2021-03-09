@@ -35,6 +35,12 @@
       3: {
         id: 3,
         name: "frog",
+      }
+    },
+    tagged_photos: {
+      4: {
+        id: 4,
+        tag_id: 3,
         photo_id: 3,
       }
     },
